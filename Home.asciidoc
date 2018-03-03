@@ -1,0 +1,7 @@
+= GitVersion Plugin Documentation
+
+- *Defining Rules* explains how to define versioning rules, and all the tools at your disposal.
+- *Determining the Version* shows several approaches to setting the version with the
+  help of the plugin, and discusses which one is best in which case.
+- *Continuous Integration* discusses the usage of the plugin on various
+  Continuous Integration (CI) servers.
